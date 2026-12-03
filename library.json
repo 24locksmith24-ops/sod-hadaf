@@ -5,7 +5,7 @@
     "ref": "Psalms 145",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -16,7 +16,7 @@
     "ref": "Psalms 93",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -27,7 +27,7 @@
     "ref": "Psalms 150",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -38,7 +38,7 @@
     "ref": "Psalms 92",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -49,7 +49,7 @@
     "ref": "Exodus 20:1-14",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -60,7 +60,7 @@
     "ref": "Genesis 22:1-19",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -71,7 +71,7 @@
     "ref": "Numbers 28:1-8",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -82,7 +82,7 @@
     "ref": "Numbers 15:37-41",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -93,7 +93,7 @@
     "ref": "Deuteronomy 6:4-9",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -104,7 +104,7 @@
     "ref": "Deuteronomy 11:13-21",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -115,7 +115,7 @@
     "ref": "Psalms 126",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 216,
+    "count": 217,
     "from": [
       "תפילות"
     ]
@@ -126,7 +126,7 @@
     "ref": "Exodus 34:6-7",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 215,
+    "count": 216,
     "from": [
       "תפילות"
     ]
@@ -137,16 +137,16 @@
     "ref": "Steinsaltz on Chullin 27a:1",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 214,
+    "count": 215,
     "from": [
-      "בכורות מ״ז",
-      "בכורות ס׳",
-      "ערכין י״ד",
       "ערכין ב׳",
-      "ערכין ט׳",
+      "בכורות ס׳",
+      "בכורות מ״ז",
       "ערכין ט״ו",
-      "ערכין י״ב",
-      "בכורות נ״ט"
+      "ערכין ט״ז",
+      "בכורות נ״ט",
+      "ערכין ט׳",
+      "ערכין י״ד"
     ]
   },
   {
@@ -173,16 +173,16 @@
     "ref": "Rabbeinu Gershom on Chullin 28a:1",
     "first_seen": "2026-05-28",
     "last_seen": "2026-12-03",
-    "count": 144,
+    "count": 145,
     "from": [
-      "בכורות מ״ז",
-      "בכורות ס׳",
-      "ערכין י״ד",
-      "ערכין ב׳",
-      "ערכין ט׳",
       "בכורות מ״ו",
+      "ערכין ב׳",
+      "בכורות ס׳",
+      "בכורות מ״ז",
       "ערכין ט״ו",
-      "ערכין י״ב"
+      "ערכין ט״ז",
+      "ערכין ט׳",
+      "ערכין י״ד"
     ]
   },
   {
@@ -191,16 +191,16 @@
     "ref": "Tosafot on Chullin 27a:1:1",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-03",
-    "count": 143,
+    "count": 144,
     "from": [
-      "ערכין י״ד",
-      "בכורות כ״ו",
-      "ערכין ט׳",
       "בכורות מ״ו",
-      "ערכין ו׳",
-      "בכורות נ״ד",
       "ערכין ט״ו",
-      "ערכין י״ב"
+      "ערכין ט״ז",
+      "בכורות נ״ד",
+      "בכורות כ״ו",
+      "ערכין ו׳",
+      "ערכין ט׳",
+      "ערכין י״ד"
     ]
   },
   {
@@ -245,7 +245,7 @@
     "ref": "Psalms 104",
     "first_seen": "2026-10-21",
     "last_seen": "2026-12-03",
-    "count": 56,
+    "count": 57,
     "from": [
       "תפילות"
     ]
@@ -256,7 +256,7 @@
     "ref": "Psalms 91",
     "first_seen": "2026-10-21",
     "last_seen": "2026-12-03",
-    "count": 56,
+    "count": 57,
     "from": [
       "תפילות"
     ]
@@ -320,17 +320,17 @@
     "category": "Halakhah",
     "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
     "first_seen": "2026-05-27",
-    "last_seen": "2026-11-17",
-    "count": 39,
+    "last_seen": "2026-12-03",
+    "count": 40,
     "from": [
-      "חולין צ״ד",
-      "חולין צ״א",
       "חולין צ׳",
       "חולין ק״י",
       "בכורות ס׳",
+      "ערכין ט״ז",
       "חולין כ״ח",
-      "חולין ס״א",
-      "בכורות מ״ח"
+      "חולין צ״א",
+      "בכורות מ״ח",
+      "חולין ס״א"
     ]
   },
   {
@@ -1058,6 +1058,23 @@
     ]
   },
   {
+    "name": "ספר התשב\"ץ",
+    "category": "Responsa",
+    "ref": "Sefer HaTashbetz, Part I 110:2",
+    "first_seen": "2026-06-07",
+    "last_seen": "2026-12-03",
+    "count": 10,
+    "from": [
+      "חולין צ״ו",
+      "ערכין ט״ז",
+      "חולין צ״ח",
+      "בכורות נ״ד",
+      "חולין ל״ח",
+      "חולין צ״ה",
+      "חולין מ״ב"
+    ]
+  },
+  {
     "name": "צפנת פענח על משנה תורה, הלכות מאכלות אסורות",
     "category": "Quoting Commentary",
     "ref": "Tzafnat Pa'neach on Mishneh Torah, Forbidden Foods 10:9:1",
@@ -1116,22 +1133,6 @@
       "חולין מ״ז",
       "חולין מ״ו",
       "חולין מ״ט"
-    ]
-  },
-  {
-    "name": "ספר התשב\"ץ",
-    "category": "Responsa",
-    "ref": "Sefer HaTashbetz, Part I 110:2",
-    "first_seen": "2026-06-07",
-    "last_seen": "2026-11-11",
-    "count": 9,
-    "from": [
-      "חולין צ״ה",
-      "חולין ל״ח",
-      "חולין צ״ח",
-      "חולין צ״ו",
-      "בכורות נ״ד",
-      "חולין מ״ב"
     ]
   },
   {
@@ -1896,6 +1897,20 @@
     ]
   },
   {
+    "name": "תהילים ג׳",
+    "category": "תוספת לימוד",
+    "ref": "",
+    "first_seen": "2026-11-03",
+    "last_seen": "2026-12-03",
+    "count": 5,
+    "from": [
+      "ערכין ט״ו",
+      "ערכין ט״ז",
+      "בכורות מ״ו",
+      "בכורות מ״ה"
+    ]
+  },
+  {
     "name": "Leviticus 22:26-23:44",
     "category": "פרשת השבוע",
     "ref": "Leviticus 22:26-23:44",
@@ -1989,6 +2004,19 @@
     "from": [
       "חולין קל״ג",
       "חולין פ״א"
+    ]
+  },
+  {
+    "name": "חידושי אגדות",
+    "category": "Commentary",
+    "ref": "Chidushei Agadot on Bekhorot 5a:2",
+    "first_seen": "2026-09-23",
+    "last_seen": "2026-12-03",
+    "count": 4,
+    "from": [
+      "ערכין ט״ו",
+      "ערכין ט״ז",
+      "בכורות ה׳"
     ]
   },
   {
@@ -2691,19 +2719,6 @@
     ]
   },
   {
-    "name": "תהילים ג׳",
-    "category": "תוספת לימוד",
-    "ref": "",
-    "first_seen": "2026-11-03",
-    "last_seen": "2026-12-03",
-    "count": 4,
-    "from": [
-      "בכורות מ״ו",
-      "בכורות מ״ה",
-      "ערכין ט״ו"
-    ]
-  },
-  {
     "name": "תהילים כ״ו",
     "category": "תוספת לימוד",
     "ref": "",
@@ -2895,15 +2910,15 @@
     ]
   },
   {
-    "name": "חידושי אגדות",
-    "category": "Commentary",
-    "ref": "Chidushei Agadot on Bekhorot 5a:2",
-    "first_seen": "2026-09-23",
+    "name": "משנה תורה, הלכות דעות",
+    "category": "Halakhah",
+    "ref": "Mishneh Torah, Human Dispositions 2:6",
+    "first_seen": "2026-08-02",
     "last_seen": "2026-12-03",
     "count": 3,
     "from": [
-      "ערכין ט״ו",
-      "בכורות ה׳"
+      "ערכין ט״ז",
+      "חולין צ״ד"
     ]
   },
   {
@@ -2941,6 +2956,18 @@
     ]
   },
   {
+    "name": "פרדס יוסף",
+    "category": "Quoting Commentary",
+    "ref": "Pardes Yosef, Leviticus 11:47:4",
+    "first_seen": "2026-10-08",
+    "last_seen": "2026-12-03",
+    "count": 3,
+    "from": [
+      "בכורות כ׳",
+      "ערכין ט״ז"
+    ]
+  },
+  {
     "name": "שיטה מקובצת על כתובות",
     "category": "Quoting Commentary",
     "ref": "Shita Mekubetzet on Ketubot 102a:1",
@@ -2950,6 +2977,18 @@
     "from": [
       "בכורות נ״א",
       "ערכין ט״ו"
+    ]
+  },
+  {
+    "name": "שערי תורת בבל",
+    "category": "Commentary",
+    "ref": "Sha'arei Torat Bavel on Chullin 39a:1",
+    "first_seen": "2026-06-08",
+    "last_seen": "2026-12-03",
+    "count": 3,
+    "from": [
+      "ערכין ט״ז",
+      "חולין ל״ט"
     ]
   },
   {
@@ -4903,6 +4942,17 @@
     ]
   },
   {
+    "name": "משנה נגעים ה׳:ב׳-ג׳",
+    "category": "משנה",
+    "ref": "",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "count": 2,
+    "from": [
+      "ערכין ט״ז"
+    ]
+  },
+  {
     "name": "משנה פרה",
     "category": "Mishnah",
     "ref": "Mishnah Parah 8:7",
@@ -4922,17 +4972,6 @@
     "count": 2,
     "from": [
       "בכורות נ״ב"
-    ]
-  },
-  {
-    "name": "משנה תורה, הלכות דעות",
-    "category": "Halakhah",
-    "ref": "Mishneh Torah, Human Dispositions 2:6",
-    "first_seen": "2026-08-02",
-    "last_seen": "2026-08-02",
-    "count": 2,
-    "from": [
-      "חולין צ״ד"
     ]
   },
   {
@@ -5230,17 +5269,6 @@
     "count": 2,
     "from": [
       "חולין ק״י"
-    ]
-  },
-  {
-    "name": "פרדס יוסף",
-    "category": "Quoting Commentary",
-    "ref": "Pardes Yosef, Leviticus 11:47:4",
-    "first_seen": "2026-10-08",
-    "last_seen": "2026-10-08",
-    "count": 2,
-    "from": [
-      "בכורות כ׳"
     ]
   },
   {
@@ -5764,17 +5792,6 @@
     ]
   },
   {
-    "name": "שערי תורת בבל",
-    "category": "Commentary",
-    "ref": "Sha'arei Torat Bavel on Chullin 39a:1",
-    "first_seen": "2026-06-08",
-    "last_seen": "2026-06-09",
-    "count": 2,
-    "from": [
-      "חולין ל״ט"
-    ]
-  },
-  {
     "name": "שערי תורת בבל על תמיד",
     "category": "Quoting Commentary",
     "ref": "Sha'arei Torat Bavel on Tamid 30a:1",
@@ -6047,18 +6064,6 @@
     "count": 2,
     "from": [
       "חולין מ׳"
-    ]
-  },
-  {
-    "name": "תרגום אונקלוס על בראשית",
-    "category": "Targum",
-    "ref": "Onkelos Genesis 23:1",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-12",
-    "count": 2,
-    "from": [
-      "בכורות מ״ז",
-      "בכורות נ״ה"
     ]
   }
 ]
