@@ -5,7 +5,7 @@
     "ref": "Psalms 145",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -16,7 +16,7 @@
     "ref": "Psalms 93",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -27,7 +27,7 @@
     "ref": "Psalms 150",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -38,7 +38,7 @@
     "ref": "Psalms 92",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -49,7 +49,7 @@
     "ref": "Exodus 20:1-14",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -60,7 +60,7 @@
     "ref": "Genesis 22:1-19",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -71,7 +71,7 @@
     "ref": "Numbers 28:1-8",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -82,7 +82,7 @@
     "ref": "Numbers 15:37-41",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -93,7 +93,7 @@
     "ref": "Deuteronomy 6:4-9",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -104,7 +104,7 @@
     "ref": "Deuteronomy 11:13-21",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -115,7 +115,7 @@
     "ref": "Psalms 126",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 218,
+    "count": 219,
     "from": [
       "תפילות"
     ]
@@ -126,7 +126,7 @@
     "ref": "Exodus 34:6-7",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 217,
+    "count": 218,
     "from": [
       "תפילות"
     ]
@@ -137,16 +137,16 @@
     "ref": "Steinsaltz on Chullin 27a:1",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 216,
+    "count": 217,
     "from": [
+      "ערכין ט״ו",
       "בכורות נ״ט",
+      "ערכין ט״ז",
+      "ערכין י״ד",
+      "ערכין ב׳",
       "בכורות מ״ז",
       "ערכין כ״ו",
-      "ערכין ט׳",
-      "ערכין ט״ז",
-      "ערכין ט״ו",
-      "ערכין י״ד",
-      "ערכין ב׳"
+      "ערכין ט׳"
     ]
   },
   {
@@ -155,16 +155,16 @@
     "ref": "Rashi on Chullin 27a:1:1",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 211,
+    "count": 212,
     "from": [
+      "בכורות ס׳",
+      "ערכין ט״ו",
+      "בכורות מ״ד",
+      "ערכין י״ד",
       "בכורות מ״ז",
       "ערכין כ״ו",
       "ערכין ט׳",
-      "בכורות נ״א",
-      "בכורות מ״ד",
-      "ערכין ט״ו",
-      "ערכין י״ד",
-      "בכורות ס׳"
+      "בכורות נ״א"
     ]
   },
   {
@@ -173,16 +173,16 @@
     "ref": "Rabbeinu Gershom on Chullin 28a:1",
     "first_seen": "2026-05-28",
     "last_seen": "2026-12-13",
-    "count": 146,
+    "count": 147,
     "from": [
-      "בכורות מ״ז",
-      "בכורות מ״ו",
-      "ערכין כ״ו",
-      "ערכין ט׳",
       "ערכין ט״ו",
       "ערכין ט״ז",
+      "בכורות מ״ו",
       "ערכין י״ד",
-      "ערכין ב׳"
+      "ערכין ב׳",
+      "בכורות מ״ז",
+      "ערכין כ״ו",
+      "ערכין ט׳"
     ]
   },
   {
@@ -227,7 +227,18 @@
     "ref": "Psalms 104",
     "first_seen": "2026-10-21",
     "last_seen": "2026-12-13",
-    "count": 58,
+    "count": 59,
+    "from": [
+      "תפילות"
+    ]
+  },
+  {
+    "name": "יושב בסתר (למנצח) — תהילים צ״א",
+    "category": "תפילה (מקור)",
+    "ref": "Psalms 91",
+    "first_seen": "2026-10-21",
+    "last_seen": "2026-12-13",
+    "count": 59,
     "from": [
       "תפילות"
     ]
@@ -251,14 +262,21 @@
     ]
   },
   {
-    "name": "יושב בסתר (למנצח) — תהילים צ״א",
-    "category": "תפילה (מקור)",
-    "ref": "Psalms 91",
-    "first_seen": "2026-10-21",
+    "name": "הגהות יעב\"ץ",
+    "category": "Commentary",
+    "ref": "Haggahot Ya'avetz on Chullin 28a:2",
+    "first_seen": "2026-05-28",
     "last_seen": "2026-12-13",
-    "count": 58,
+    "count": 50,
     "from": [
-      "תפילות"
+      "ערכין ה׳",
+      "בכורות מ״ו",
+      "בכורות מ״א",
+      "חולין ל״ט",
+      "ערכין כ״ו",
+      "חולין קט״ו",
+      "ערכין ט׳",
+      "חולין קל״א"
     ]
   },
   {
@@ -280,21 +298,21 @@
     ]
   },
   {
-    "name": "הגהות יעב\"ץ",
-    "category": "Commentary",
-    "ref": "Haggahot Ya'avetz on Chullin 28a:2",
-    "first_seen": "2026-05-28",
+    "name": "ספר מצוות גדול",
+    "category": "Halakhah",
+    "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
+    "first_seen": "2026-05-27",
     "last_seen": "2026-12-13",
-    "count": 49,
+    "count": 42,
     "from": [
-      "בכורות מ״א",
-      "בכורות מ״ו",
-      "חולין קט״ו",
+      "חולין ס״א",
+      "חולין צ׳",
+      "ערכין ט״ז",
+      "חולין צ״א",
+      "בכורות מ״ח",
       "ערכין כ״ו",
-      "ערכין ה׳",
-      "ערכין ט׳",
-      "חולין ל״ט",
-      "חולין קל״א"
+      "חולין כ״ח",
+      "חולין ק״י"
     ]
   },
   {
@@ -313,24 +331,6 @@
       "חולין קכ״ט",
       "חולין פ״ז",
       "חולין ק״ג"
-    ]
-  },
-  {
-    "name": "ספר מצוות גדול",
-    "category": "Halakhah",
-    "ref": "Sefer Mitzvot Gadol, Positive Commandments 63",
-    "first_seen": "2026-05-27",
-    "last_seen": "2026-12-13",
-    "count": 41,
-    "from": [
-      "חולין צ׳",
-      "חולין ק״י",
-      "ערכין כ״ו",
-      "חולין כ״ח",
-      "חולין ס״א",
-      "חולין צ״א",
-      "ערכין ט״ז",
-      "בכורות מ״ח"
     ]
   },
   {
@@ -375,16 +375,16 @@
     "ref": "Sifra, Emor, Section 8 3",
     "first_seen": "2026-06-07",
     "last_seen": "2026-12-13",
-    "count": 30,
+    "count": 31,
     "from": [
-      "חולין קי״ח",
-      "בכורות נ״ד",
-      "בכורות נ״ג",
-      "ערכין כ״ו",
-      "ערכין ה׳",
-      "בכורות מ״ד",
       "בכורות ס׳",
-      "בכורות ל״ט"
+      "בכורות ל״ט",
+      "ערכין ה׳",
+      "בכורות נ״ג",
+      "בכורות נ״ד",
+      "בכורות מ״ד",
+      "חולין קי״ח",
+      "ערכין כ״ו"
     ]
   },
   {
@@ -519,16 +519,16 @@
     "ref": "Leviticus 11:47",
     "first_seen": "2026-06-11",
     "last_seen": "2026-12-13",
-    "count": 20,
+    "count": 21,
     "from": [
-      "חולין קי״ח",
+      "ערכין ה׳",
       "חולין צ׳",
       "חולין קי״ז",
-      "ערכין כ״ו",
-      "ערכין ה׳",
-      "חולין מ״ב",
       "ערכין י״ד",
-      "ערכין ב׳"
+      "ערכין ב׳",
+      "חולין קי״ח",
+      "ערכין כ״ו",
+      "חולין מ״ב"
     ]
   },
   {
@@ -2443,6 +2443,17 @@
     ]
   },
   {
+    "name": "משנה נגעים ח׳:ד׳-ה׳",
+    "category": "משנה",
+    "ref": "",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "count": 4,
+    "from": [
+      "ערכין כ״ו"
+    ]
+  },
+  {
     "name": "משנה תורה, הלכות איסורי המזבח",
     "category": "Halakhah",
     "ref": "Mishneh Torah, Things Forbidden on the Altar 3:8",
@@ -2899,6 +2910,19 @@
     ]
   },
   {
+    "name": "אור החיים",
+    "category": "Commentary",
+    "ref": "Or HaChaim on Genesis 23:1:1",
+    "first_seen": "2026-11-04",
+    "last_seen": "2026-12-13",
+    "count": 3,
+    "from": [
+      "ערכין כ״ו",
+      "בכורות נ״ה",
+      "בכורות מ״ז"
+    ]
+  },
+  {
     "name": "חולין ל״ב",
     "category": "דף יומי",
     "ref": "Chullin 32",
@@ -2907,6 +2931,19 @@
     "count": 3,
     "from": [
       "חולין ל״ב"
+    ]
+  },
+  {
+    "name": "כלי יקר",
+    "category": "Commentary",
+    "ref": "Kli Yakar on Genesis 23:1:1",
+    "first_seen": "2026-11-04",
+    "last_seen": "2026-12-13",
+    "count": 3,
+    "from": [
+      "ערכין כ״ו",
+      "בכורות נ״ה",
+      "בכורות מ״ז"
     ]
   },
   {
@@ -2965,6 +3002,45 @@
     "from": [
       "בכורות כ׳",
       "ערכין ט״ז"
+    ]
+  },
+  {
+    "name": "קיצור בעל הטורים ",
+    "category": "Commentary",
+    "ref": "Kitzur Ba'al HaTurim on Genesis 23:1:1",
+    "first_seen": "2026-11-04",
+    "last_seen": "2026-12-13",
+    "count": 3,
+    "from": [
+      "ערכין כ״ו",
+      "בכורות נ״ה",
+      "בכורות מ״ז"
+    ]
+  },
+  {
+    "name": "רמב\"ן",
+    "category": "Commentary",
+    "ref": "Ramban on Genesis 23:1:1",
+    "first_seen": "2026-11-04",
+    "last_seen": "2026-12-13",
+    "count": 3,
+    "from": [
+      "ערכין כ״ו",
+      "בכורות נ״ה",
+      "בכורות מ״ז"
+    ]
+  },
+  {
+    "name": "רשב\"ם",
+    "category": "Commentary",
+    "ref": "Rashbam on Genesis 23:1:1",
+    "first_seen": "2026-11-04",
+    "last_seen": "2026-12-13",
+    "count": 3,
+    "from": [
+      "ערכין כ״ו",
+      "בכורות נ״ה",
+      "בכורות מ״ז"
     ]
   },
   {
@@ -3028,18 +3104,6 @@
     "name": "אבן עזרא",
     "category": "Commentary",
     "ref": "Ibn Ezra on Genesis 23:1:1",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-12",
-    "count": 2,
-    "from": [
-      "בכורות מ״ז",
-      "בכורות נ״ה"
-    ]
-  },
-  {
-    "name": "אור החיים",
-    "category": "Commentary",
-    "ref": "Or HaChaim on Genesis 23:1:1",
     "first_seen": "2026-11-04",
     "last_seen": "2026-11-12",
     "count": 2,
@@ -4523,18 +4587,6 @@
     ]
   },
   {
-    "name": "כלי יקר",
-    "category": "Commentary",
-    "ref": "Kli Yakar on Genesis 23:1:1",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-12",
-    "count": 2,
-    "from": [
-      "בכורות מ״ז",
-      "בכורות נ״ה"
-    ]
-  },
-  {
     "name": "כסף משנה על משנה תורה, הלכות ביאת מקדש",
     "category": "Quoting Commentary",
     "ref": "Kessef Mishneh on Mishneh Torah, Admission into the Sanctuary 8:5:1",
@@ -4953,17 +5005,6 @@
     ]
   },
   {
-    "name": "משנה נגעים ח׳:ד׳-ה׳",
-    "category": "משנה",
-    "ref": "",
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13",
-    "count": 2,
-    "from": [
-      "ערכין כ״ו"
-    ]
-  },
-  {
     "name": "משנה פרה",
     "category": "Mishnah",
     "ref": "Mishnah Parah 8:7",
@@ -5349,18 +5390,6 @@
     ]
   },
   {
-    "name": "קיצור בעל הטורים ",
-    "category": "Commentary",
-    "ref": "Kitzur Ba'al HaTurim on Genesis 23:1:1",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-12",
-    "count": 2,
-    "from": [
-      "בכורות מ״ז",
-      "בכורות נ״ה"
-    ]
-  },
-  {
     "name": "קנאת סופרים על ספר המצוות",
     "category": "Quoting Commentary",
     "ref": "Kinaat Sofrim on Sefer HaMitzvot, Shorashim 9:25",
@@ -5504,18 +5533,6 @@
     ]
   },
   {
-    "name": "רמב\"ן",
-    "category": "Commentary",
-    "ref": "Ramban on Genesis 23:1:1",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-12",
-    "count": 2,
-    "from": [
-      "בכורות מ״ז",
-      "בכורות נ״ה"
-    ]
-  },
-  {
     "name": "רמב\"ן על בראשית",
     "category": "Quoting Commentary",
     "ref": "Ramban on Genesis 30:41:1",
@@ -5590,18 +5607,6 @@
     "count": 2,
     "from": [
       "חולין פ״ח"
-    ]
-  },
-  {
-    "name": "רשב\"ם",
-    "category": "Commentary",
-    "ref": "Rashbam on Genesis 23:1:1",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-12",
-    "count": 2,
-    "from": [
-      "בכורות מ״ז",
-      "בכורות נ״ה"
     ]
   },
   {
