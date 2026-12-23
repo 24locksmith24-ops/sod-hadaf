@@ -5,7 +5,7 @@
     "ref": "Psalms 145",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -16,7 +16,7 @@
     "ref": "Psalms 93",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -27,7 +27,7 @@
     "ref": "Psalms 150",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -38,7 +38,7 @@
     "ref": "Psalms 92",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -49,7 +49,7 @@
     "ref": "Exodus 20:1-14",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -60,7 +60,7 @@
     "ref": "Genesis 22:1-19",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -71,7 +71,7 @@
     "ref": "Numbers 28:1-8",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -82,7 +82,7 @@
     "ref": "Numbers 15:37-41",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -93,7 +93,7 @@
     "ref": "Deuteronomy 6:4-9",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -104,7 +104,7 @@
     "ref": "Deuteronomy 11:13-21",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -115,7 +115,7 @@
     "ref": "Psalms 126",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 235,
+    "count": 236,
     "from": [
       "תפילות"
     ]
@@ -126,7 +126,7 @@
     "ref": "Exodus 34:6-7",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 234,
+    "count": 235,
     "from": [
       "תפילות"
     ]
@@ -191,16 +191,16 @@
     "ref": "Tosafot on Chullin 27a:1:1",
     "first_seen": "2026-05-27",
     "last_seen": "2026-12-23",
-    "count": 151,
+    "count": 152,
     "from": [
+      "בכורות נ״ד",
       "בכורות כ״ו",
       "ערכין ט״ו",
-      "ערכין י״ד",
-      "ערכין ט״ז",
       "תמורה ג׳",
       "ערכין ל׳",
-      "בכורות נ״ד",
-      "בכורות מ״ו"
+      "ערכין י״ד",
+      "בכורות מ״ו",
+      "ערכין ט״ז"
     ]
   },
   {
@@ -227,7 +227,7 @@
     "ref": "Psalms 104",
     "first_seen": "2026-10-21",
     "last_seen": "2026-12-23",
-    "count": 75,
+    "count": 76,
     "from": [
       "תפילות"
     ]
@@ -238,7 +238,7 @@
     "ref": "Psalms 91",
     "first_seen": "2026-10-21",
     "last_seen": "2026-12-23",
-    "count": 75,
+    "count": 76,
     "from": [
       "תפילות"
     ]
@@ -460,6 +460,24 @@
     ]
   },
   {
+    "name": "תורה תמימה על התורה",
+    "category": "Quoting Commentary",
+    "ref": "Torah Temimah on Torah, Leviticus 11:2:1",
+    "first_seen": "2026-06-11",
+    "last_seen": "2026-12-23",
+    "count": 27,
+    "from": [
+      "בכורות נ״ה",
+      "ערכין ל״ג",
+      "תמורה ב׳",
+      "ערכין כ״ז",
+      "חולין מ״ב",
+      "ערכין ו׳",
+      "חולין ס״ג",
+      "תמורה ג׳"
+    ]
+  },
+  {
     "name": "ספר הערוך",
     "category": "Reference",
     "ref": "Sefer HeArukh, Letter Yod 61",
@@ -493,24 +511,6 @@
       "חולין ל״ח",
       "חולין ס״ו",
       "ערכין ט״ו"
-    ]
-  },
-  {
-    "name": "תורה תמימה על התורה",
-    "category": "Quoting Commentary",
-    "ref": "Torah Temimah on Torah, Leviticus 11:2:1",
-    "first_seen": "2026-06-11",
-    "last_seen": "2026-12-23",
-    "count": 26,
-    "from": [
-      "ערכין כ״ז",
-      "בכורות נ״ה",
-      "חולין ס״ג",
-      "חולין מ״ב",
-      "תמורה ב׳",
-      "ערכין ו׳",
-      "ערכין ל״ג",
-      "תמורה ג׳"
     ]
   },
   {
@@ -744,6 +744,23 @@
     ]
   },
   {
+    "name": "תוספות על מנחות",
+    "category": "Quoting Commentary",
+    "ref": "Tosafot on Menachot 20b:1:2",
+    "first_seen": "2026-08-25",
+    "last_seen": "2026-12-23",
+    "count": 14,
+    "from": [
+      "חולין קי״ז",
+      "ערכין כ״ט",
+      "חולין ק״ל",
+      "ערכין י״ב",
+      "תמורה ג׳",
+      "תמורה ב׳",
+      "חולין קכ״ט"
+    ]
+  },
+  {
     "name": "תשובות מהר\"ם",
     "category": "Responsa",
     "ref": "Teshuvot Maharam, Lemberg Edition 324:1",
@@ -828,23 +845,6 @@
       "חולין ק״ח",
       "בכורות נ״ט",
       "חולין ע״ז"
-    ]
-  },
-  {
-    "name": "תוספות על מנחות",
-    "category": "Quoting Commentary",
-    "ref": "Tosafot on Menachot 20b:1:2",
-    "first_seen": "2026-08-25",
-    "last_seen": "2026-12-23",
-    "count": 13,
-    "from": [
-      "ערכין כ״ט",
-      "חולין ק״ל",
-      "ערכין י״ב",
-      "חולין קכ״ט",
-      "תמורה ג׳",
-      "חולין קי״ז",
-      "תמורה ב׳"
     ]
   },
   {
@@ -1419,6 +1419,20 @@
     ]
   },
   {
+    "name": "צפנת פענח על משנה תורה, הלכות מתנות עניים",
+    "category": "Quoting Commentary",
+    "ref": "Tzafnat Pa'neach on Mishneh Torah, Gifts to the Poor 10:4:1",
+    "first_seen": "2026-06-14",
+    "last_seen": "2026-12-23",
+    "count": 8,
+    "from": [
+      "חולין קל״ח",
+      "תמורה ג׳",
+      "חולין מ״ה",
+      "חולין קל״א"
+    ]
+  },
+  {
     "name": "צפנת פענח על משנה תורה, הלכות ערכים וחרמין",
     "category": "Quoting Commentary",
     "ref": "Tzafnat Pa'neach on Mishneh Torah, Appraisals and Devoted Property 6:8:1",
@@ -1565,6 +1579,34 @@
     ]
   },
   {
+    "name": "תוספות על זבחים",
+    "category": "Quoting Commentary",
+    "ref": "Tosafot on Zevachim 82b:8:1",
+    "first_seen": "2026-07-07",
+    "last_seen": "2026-12-23",
+    "count": 8,
+    "from": [
+      "תמורה ב׳",
+      "חולין ק״א",
+      "חולין ס״ח",
+      "תמורה ג׳"
+    ]
+  },
+  {
+    "name": "תשובות הריב\"ש",
+    "category": "Responsa",
+    "ref": "Teshuvot HaRivash 384:1",
+    "first_seen": "2026-07-26",
+    "last_seen": "2026-12-23",
+    "count": 8,
+    "from": [
+      "חולין פ״ז",
+      "בכורות ל״ז",
+      "חולין צ״א",
+      "תמורה ג׳"
+    ]
+  },
+  {
     "name": "הכתב והקבלה",
     "category": "Quoting Commentary",
     "ref": "HaKtav VeHaKabalah, Leviticus 11:18:1",
@@ -1592,20 +1634,6 @@
     ]
   },
   {
-    "name": "צפנת פענח על משנה תורה, הלכות מתנות עניים",
-    "category": "Quoting Commentary",
-    "ref": "Tzafnat Pa'neach on Mishneh Torah, Gifts to the Poor 10:4:1",
-    "first_seen": "2026-06-14",
-    "last_seen": "2026-12-23",
-    "count": 7,
-    "from": [
-      "תמורה ג׳",
-      "חולין מ״ה",
-      "חולין קל״ח",
-      "חולין קל״א"
-    ]
-  },
-  {
     "name": "תהילים ה׳",
     "category": "תוספת לימוד",
     "ref": "",
@@ -1617,34 +1645,6 @@
       "חולין ס״ו",
       "בכורות מ״ח",
       "חולין צ״ז"
-    ]
-  },
-  {
-    "name": "תוספות על זבחים",
-    "category": "Quoting Commentary",
-    "ref": "Tosafot on Zevachim 82b:8:1",
-    "first_seen": "2026-07-07",
-    "last_seen": "2026-12-23",
-    "count": 7,
-    "from": [
-      "חולין ק״א",
-      "תמורה ג׳",
-      "חולין ס״ח",
-      "תמורה ב׳"
-    ]
-  },
-  {
-    "name": "תשובות הריב\"ש",
-    "category": "Responsa",
-    "ref": "Teshuvot HaRivash 384:1",
-    "first_seen": "2026-07-26",
-    "last_seen": "2026-12-23",
-    "count": 7,
-    "from": [
-      "בכורות ל״ז",
-      "חולין צ״א",
-      "חולין פ״ז",
-      "תמורה ג׳"
     ]
   },
   {
@@ -1974,6 +1974,19 @@
     ]
   },
   {
+    "name": "תוספות על סנהדרין",
+    "category": "Quoting Commentary",
+    "ref": "Tosafot on Sanhedrin 83b:1:1",
+    "first_seen": "2026-08-09",
+    "last_seen": "2026-12-23",
+    "count": 6,
+    "from": [
+      "בכורות ל׳",
+      "חולין ק״א",
+      "תמורה ג׳"
+    ]
+  },
+  {
     "name": "תוספות על עבודה זרה",
     "category": "Quoting Commentary",
     "ref": "Tosafot on Avodah Zarah 54a:10:1",
@@ -2093,19 +2106,6 @@
     ]
   },
   {
-    "name": "תוספות על סנהדרין",
-    "category": "Quoting Commentary",
-    "ref": "Tosafot on Sanhedrin 83b:1:1",
-    "first_seen": "2026-08-09",
-    "last_seen": "2026-12-23",
-    "count": 5,
-    "from": [
-      "חולין ק״א",
-      "תמורה ג׳",
-      "בכורות ל׳"
-    ]
-  },
-  {
     "name": "Leviticus 22:26-23:44",
     "category": "פרשת השבוע",
     "ref": "Leviticus 22:26-23:44",
@@ -2187,6 +2187,18 @@
     "from": [
       "חולין ע׳",
       "בכורות ס׳"
+    ]
+  },
+  {
+    "name": "זבחים",
+    "category": "Talmud",
+    "ref": "Zevachim 69b:13",
+    "first_seen": "2026-07-13",
+    "last_seen": "2026-12-23",
+    "count": 4,
+    "from": [
+      "חולין ע״ד",
+      "תמורה ג׳"
     ]
   },
   {
@@ -2691,6 +2703,17 @@
     ]
   },
   {
+    "name": "משנה נגעים י״א:א׳-ב׳",
+    "category": "משנה",
+    "ref": "",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
+    "count": 4,
+    "from": [
+      "תמורה ג׳"
+    ]
+  },
+  {
     "name": "משנה תורה, הלכות איסורי המזבח",
     "category": "Halakhah",
     "ref": "Mishneh Torah, Things Forbidden on the Altar 3:8",
@@ -3132,18 +3155,6 @@
     "from": [
       "חולין כ״ז",
       "חולין כ״ח"
-    ]
-  },
-  {
-    "name": "זבחים",
-    "category": "Talmud",
-    "ref": "Zevachim 69b:13",
-    "first_seen": "2026-07-13",
-    "last_seen": "2026-12-23",
-    "count": 3,
-    "from": [
-      "תמורה ג׳",
-      "חולין ע״ד"
     ]
   },
   {
@@ -5140,17 +5151,6 @@
     "count": 2,
     "from": [
       "ערכין ט״ז"
-    ]
-  },
-  {
-    "name": "משנה נגעים י״א:א׳-ב׳",
-    "category": "משנה",
-    "ref": "",
-    "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
-    "count": 2,
-    "from": [
-      "תמורה ג׳"
     ]
   },
   {
